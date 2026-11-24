@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="NanoConnect">
+  <g id="mark" transform="translate(0,5)">
+    <g id="ring" fill="none" stroke="#1B6EA8" stroke-width="4.5" stroke-linecap="round">
+      <path d="M74.32 18.40 A44 44 0 0 1 103.19 68.40"></path>
+      <path d="M88.87 93.21 A44 44 0 0 1 31.13 93.21"></path>
+      <path d="M16.81 68.40 A44 44 0 0 1 45.68 18.40"></path>
+    </g>
+    <g id="spokes" stroke="#1B6EA8" stroke-width="4.5" stroke-linecap="round">
+      <line x1="60.00" y1="40.00" x2="60.00" y2="29.00"></line>
+      <line x1="77.32" y1="70.00" x2="86.85" y2="75.50"></line>
+      <line x1="42.68" y1="70.00" x2="33.15" y2="75.50"></line>
+    </g>
+    <path id="node-top" d="M60.00 6.00 L68.66 11.00 L68.66 21.00 L60.00 26.00 L51.34 21.00 L51.34 11.00 Z" fill="#35B6E8" stroke="#35B6E8" stroke-width="5" stroke-linejoin="round"></path>
+    <path id="node-right" d="M98.11 72.00 L106.77 77.00 L106.77 87.00 L98.11 92.00 L89.44 87.00 L89.44 77.00 Z" fill="#1B6EA8" stroke="#1B6EA8" stroke-width="5" stroke-linejoin="round"></path>
+    <path id="node-left" d="M21.89 72.00 L30.56 77.00 L30.56 87.00 L21.89 92.00 L13.23 87.00 L13.23 77.00 Z" fill="#1B6EA8" stroke="#1B6EA8" stroke-width="5" stroke-linejoin="round"></path>
+    <path id="hub" d="M60.00 45.00 L72.99 52.50 L72.99 67.50 L60.00 75.00 L47.01 67.50 L47.01 52.50 Z" fill="#0F3A5F" stroke="#0F3A5F" stroke-width="6" stroke-linejoin="round"></path>
+  </g>
+</svg>
