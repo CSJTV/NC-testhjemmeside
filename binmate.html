@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BinMate – NanoConnect</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f8fc}
+a{color:#0b5ed7}a:hover{color:#094db3}
+.nc-nav a{text-decoration:none}.nc-nav a:hover{color:#0b5ed7!important}
+.nc-btn{transition:background .15s ease}.nc-btn:hover{background:#094db3!important;color:#ffffff!important}
+.nc-2col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.nc-3col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.nc-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.nc-flow{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1.35fr);gap:10px;align-items:center}
+.nc-grid{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px}
+@media (max-width:960px){
+.nc-2col,.nc-3col{grid-template-columns:minmax(0,1fr);gap:28px}
+.nc-4col{grid-template-columns:repeat(2,minmax(0,1fr))}
+.nc-flow{grid-template-columns:minmax(0,1fr)}
+.nc-arrow{transform:rotate(90deg);justify-self:center}
+}
+</style>
+</head>
+<body>
+<div style="background: #f5f8fc; color: #0b2545; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+<header style="position: relative; z-index: 20; background: #ffffff; border-bottom: 1px solid #e1e8f0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #0b2545">
+<svg aria-hidden="true" width="40" height="40" viewBox="0 0 120 120">
+<g transform="translate(0,5)">
+<g fill="none" stroke="#1B6EA8" stroke-width="4.5" stroke-linecap="round"><path d="M74.32 18.40 A44 44 0 0 1 103.19 68.40"></path><path d="M88.87 93.21 A44 44 0 0 1 31.13 93.21"></path><path d="M16.81 68.40 A44 44 0 0 1 45.68 18.40"></path></g>
+<g stroke="#1B6EA8" stroke-width="4.5" stroke-linecap="round"><line x1="60.00" y1="40.00" x2="60.00" y2="29.00"></line><line x1="77.32" y1="70.00" x2="86.85" y2="75.50"></line><line x1="42.68" y1="70.00" x2="33.15" y2="75.50"></line></g>
+<path d="M60.00 6.00 L68.66 11.00 L68.66 21.00 L60.00 26.00 L51.34 21.00 L51.34 11.00 Z" fill="#35B6E8" stroke="#35B6E8" stroke-width="5" stroke-linejoin="round"></path>
+<path d="M98.11 72.00 L106.77 77.00 L106.77 87.00 L98.11 92.00 L89.44 87.00 L89.44 77.00 Z" fill="#1B6EA8" stroke="#1B6EA8" stroke-width="5" stroke-linejoin="round"></path>
+<path d="M21.89 72.00 L30.56 77.00 L30.56 87.00 L21.89 92.00 L13.23 87.00 L13.23 77.00 Z" fill="#1B6EA8" stroke="#1B6EA8" stroke-width="5" stroke-linejoin="round"></path>
+<path d="M60.00 45.00 L72.99 52.50 L72.99 67.50 L60.00 75.00 L47.01 67.50 L47.01 52.50 Z" fill="#0F3A5F" stroke="#0F3A5F" stroke-width="6" stroke-linejoin="round"></path>
+</g>
+</svg>
+<span style="font-size: 24px; font-weight: 700; letter-spacing: -0.02em">NanoConnect</span>
+</a>
+<nav class="nc-nav" aria-label="Hovedmenu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 36px; font-size: 17px; font-weight: 500">
+<a href="binmate.html" aria-current="page" style="padding: 12px 0; color: #0b5ed7; font-weight: 600; box-shadow: inset 0 -2px 0 #0b5ed7">BinMate</a>
+<a href="om-os.html" style="padding: 12px 0; color: #0b2545">Om os</a>
+<a href="kontakt.html" style="padding: 12px 0; color: #0b2545">Kontakt os</a>
+</nav>
+</div>
+</header>
+<main id="top">
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 40px">
+<nav aria-label="Brødkrumme" style="font-size: 15px; color: #4a6280; margin-bottom: 20px"><a href="index.html" style="color: #4a6280">Forside</a> / <span style="color: #0b2545; font-weight: 600">BinMate</span></nav>
+<div style="display: flex; flex-direction: column; gap: 20px; max-width: 780px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #0b5ed7">BinMate</span>
+<h1 style="margin: 0; font-size: clamp(38px, 4.8vw, 58px); line-height: 1.08; font-weight: 800; letter-spacing: -0.025em">Hele din containerflåde i ét overblik</h1>
+<p style="margin: 0; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.6; color: #4a6280">BinMate består af en robust sensor i containeren og en platform på web og mobil. Se fyldningsgraden i realtid, få besked før en container løber over, og planlæg afhentninger efter behov i stedet for faste ruter.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; padding-top: 4px">
+<a href="#sensor" style="font-size: 17px; font-weight: 600; text-decoration: none; padding: 12px 0">Se sensor og installation ↓</a>
+</div>
+</div>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 16px 24px 80px">
+<figure style="margin: 0; border-radius: 16px; overflow: hidden; background: #ffffff; border: 1px solid #d5dfeb; box-shadow: 0 24px 60px rgba(11,37,69,.10)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: #eef3f9; border-bottom: 1px solid #d5dfeb">
+<div aria-hidden="true" style="display: flex; gap: 8px"><span style="width: 11px; height: 11px; border-radius: 99px; background: #c4cfdc"></span><span style="width: 11px; height: 11px; border-radius: 99px; background: #c4cfdc"></span><span style="width: 11px; height: 11px; border-radius: 99px; background: #c4cfdc"></span></div>
+<span style="font-size: 13px; font-weight: 600; color: #4a6280">Eksempel med fiktive data</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px; padding: 24px; background: #f7f9fc">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px">
+<span style="font-size: 22px; font-weight: 700">Affaldshåndtering</span>
+<span style="font-size: 14px; color: #4a6280">Sorteret efter prioritet · opdateret for 5 min. siden</span>
+</div>
+<div class="nc-4col">
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 12px; background: #ffffff; border: 1px solid #e1e8f0">
+<span style="font-size: 14px; color: #4a6280">Aktive containere</span>
+<span style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em">6</span>
+<span style="font-size: 13px; color: #4a6280">Alle sensorer online</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 12px; background: #ffffff; border: 1px solid #e1e8f0">
+<span style="font-size: 14px; color: #4a6280">Tøm i dag</span>
+<span style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em">2</span>
+<span style="font-size: 13px; color: #4a6280">Over 85 % fyldt</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 12px; background: #ffffff; border: 1px solid #e1e8f0">
+<span style="font-size: 14px; color: #4a6280">Tøm denne uge</span>
+<span style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em">2</span>
+<span style="font-size: 13px; color: #4a6280">Fuld inden for 5 dage</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 12px; background: #ffffff; border: 1px solid #e1e8f0">
+<span style="font-size: 14px; color: #4a6280">Gns. fyldningsgrad</span>
+<span style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em">65 %</span>
+<span style="font-size: 13px; color: #4a6280">På tværs af containerne</span>
+</div>
+</div>
+<div style="overflow-x: auto; border-radius: 12px; background: #ffffff; border: 1px solid #e1e8f0">
+<table style="width: 100%; min-width: 820px; border-collapse: collapse; font-size: 16px">
+<caption style="text-align: left; padding: 16px 16px 4px; font-size: 17px; font-weight: 700">Prioriteret afhentning</caption>
+<thead><tr><th scope="col" style="text-align: left; padding: 12px 16px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #4a6280; border-bottom: 1px solid #e1e8f0; white-space: nowrap">Container</th><th scope="col" style="text-align: left; padding: 12px 16px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #4a6280; border-bottom: 1px solid #e1e8f0; white-space: nowrap">Placering</th><th scope="col" style="text-align: left; padding: 12px 16px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #4a6280; border-bottom: 1px solid #e1e8f0; white-space: nowrap">Type</th><th scope="col" style="text-align: left; padding: 12px 16px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #4a6280; border-bottom: 1px solid #e1e8f0; white-space: nowrap; width: 26%">Fyldning</th><th scope="col" style="text-align: left; padding: 12px 16px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #4a6280; border-bottom: 1px solid #e1e8f0; white-space: nowrap">Fuld om</th><th scope="col" style="text-align: left; padding: 12px 16px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #4a6280; border-bottom: 1px solid #e1e8f0; white-space: nowrap">Prioritet</th></tr></thead>
+<tbody>
+<tr>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; font-weight: 600">C-07</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle">Lager Nord</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">Restaffald 660 L</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; min-width: 90px; height: 8px; border-radius: 99px; background: #e8eef5"><div style="width: 94%; height: 8px; border-radius: 99px; background: #d9480f"></div></div><span style="width: 44px; text-align: right; font-weight: 600">94 %</span></div></td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">Nu</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><span style="display: inline-block; padding: 4px 10px; border-radius: 99px; background: #fdeee6; color: #a8380b; font-size: 14px; font-weight: 600; white-space: nowrap">Tøm i dag</span></td>
+</tr>
+<tr>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; font-weight: 600">C-12</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle">Kantine</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">Madaffald 240 L</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; min-width: 90px; height: 8px; border-radius: 99px; background: #e8eef5"><div style="width: 88%; height: 8px; border-radius: 99px; background: #d9480f"></div></div><span style="width: 44px; text-align: right; font-weight: 600">88 %</span></div></td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">ca. 1 dag</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><span style="display: inline-block; padding: 4px 10px; border-radius: 99px; background: #fdeee6; color: #a8380b; font-size: 14px; font-weight: 600; white-space: nowrap">Tøm i dag</span></td>
+</tr>
+<tr>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; font-weight: 600">C-21</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle">Produktion, port 2</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">Pap 1100 L</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; min-width: 90px; height: 8px; border-radius: 99px; background: #e8eef5"><div style="width: 81%; height: 8px; border-radius: 99px; background: #e8a400"></div></div><span style="width: 44px; text-align: right; font-weight: 600">81 %</span></div></td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">ca. 2 dage</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><span style="display: inline-block; padding: 4px 10px; border-radius: 99px; background: #fdf4dc; color: #7a5600; font-size: 14px; font-weight: 600; white-space: nowrap">Denne uge</span></td>
+</tr>
+<tr>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; font-weight: 600">C-03</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle">Kontor</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">Papir 240 L</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; min-width: 90px; height: 8px; border-radius: 99px; background: #e8eef5"><div style="width: 64%; height: 8px; border-radius: 99px; background: #e8a400"></div></div><span style="width: 44px; text-align: right; font-weight: 600">64 %</span></div></td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">ca. 4 dage</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><span style="display: inline-block; padding: 4px 10px; border-radius: 99px; background: #fdf4dc; color: #7a5600; font-size: 14px; font-weight: 600; white-space: nowrap">Denne uge</span></td>
+</tr>
+<tr>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; font-weight: 600">C-15</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle">Parkering Syd</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">Restaffald 660 L</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; min-width: 90px; height: 8px; border-radius: 99px; background: #e8eef5"><div style="width: 38%; height: 8px; border-radius: 99px; background: #0b5ed7"></div></div><span style="width: 44px; text-align: right; font-weight: 600">38 %</span></div></td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle; color: #4a6280">ca. 9 dage</td>
+<td style="border-bottom: 1px solid #e1e8f0; padding: 14px 16px; vertical-align: middle"><span style="display: inline-block; padding: 4px 10px; border-radius: 99px; background: #e7f0fd; color: #0b4fb5; font-size: 14px; font-weight: 600; white-space: nowrap">Ikke nødvendig</span></td>
+</tr>
+<tr>
+<td style="padding: 14px 16px; vertical-align: middle; font-weight: 600">C-09</td>
+<td style="padding: 14px 16px; vertical-align: middle">Værksted</td>
+<td style="padding: 14px 16px; vertical-align: middle; color: #4a6280">Plast 660 L</td>
+<td style="padding: 14px 16px; vertical-align: middle"><div style="display: flex; align-items: center; gap: 10px"><div style="flex: 1; min-width: 90px; height: 8px; border-radius: 99px; background: #e8eef5"><div style="width: 22%; height: 8px; border-radius: 99px; background: #0b5ed7"></div></div><span style="width: 44px; text-align: right; font-weight: 600">22 %</span></div></td>
+<td style="padding: 14px 16px; vertical-align: middle; color: #4a6280">ca. 12 dage</td>
+<td style="padding: 14px 16px; vertical-align: middle"><span style="display: inline-block; padding: 4px 10px; border-radius: 99px; background: #e7f0fd; color: #0b4fb5; font-size: 14px; font-weight: 600; white-space: nowrap">Ikke nødvendig</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+<p style="margin: 14px 0 0; font-size: 14px; color: #4a6280">Skærmbilledet viser BinMate-platformen med fiktive containere og tal.</p>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 88px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px; margin-bottom: 36px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #0b5ed7">Platformen</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; font-weight: 700; letter-spacing: -0.015em">Fra fyldningsgrad til næste afhentning</h2>
+</div>
+<div class="nc-3col">
+<article style="display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 14px; background: #ffffff; border: 1px solid #e1e8f0">
+<div aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 12px; background: #e3efff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b5ed7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M7 14v-3M11 14V8M15 14v-5M8 21h8"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700">Vurder fyldningen</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4a6280">Se fyldningsgraden for hver container på kort og i liste – på web og mobil.</p>
+</article>
+<article style="display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 14px; background: #ffffff; border: 1px solid #e1e8f0">
+<div aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 12px; background: #e3efff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b5ed7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M6 12h12M10 18h4"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700">Prioritér afhentninger</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4a6280">Containerne sorteres efter, hvor fyldte de er, og hvornår de forventes at blive fulde.</p>
+</article>
+<article style="display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 14px; background: #ffffff; border: 1px solid #e1e8f0">
+<div aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 12px; background: #e3efff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b5ed7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg></div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700">Få besked i tide</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4a6280">Alarmer, når en container nærmer sig fuld, eller hvis en sensor har brug for opmærksomhed.</p>
+</article>
+</div>
+</section>
+<section id="sensor" style="background: #ffffff; border-top: 1px solid #e1e8f0; border-bottom: 1px solid #e1e8f0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px">
+<div class="nc-2col">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #0b5ed7">Sensoren</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; font-weight: 700; letter-spacing: -0.015em">En robust sensor, bygget til containere</h2>
+<p style="margin: 0; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.6; color: #4a6280">BinMate-sensoren monteres under låget og måler fyldningsgraden i realtid. Den er vand- og støvtæt, lavet til udendørs brug og sender sine målinger direkte til BinMate-platformen.</p>
+</div>
+<img src="assets/sensor-installed.jpg" alt="BinMate-sensoren monteret på et metalbeslag under låget på en affaldscontainer" style="display: block; width: 100%; height: auto; border-radius: 16px">
+</div>
+
+<div class="nc-2col" style="margin-top: 72px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h3 style="margin: 0; font-size: 26px; font-weight: 700">Installation</h3>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 22px">
+<li style="display: flex; gap: 16px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 99px; background: #e3efff; color: #0b5ed7; font-size: 16px; font-weight: 700">1</span>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 600">Montér sensoren under låget</span><span style="font-size: 16px; line-height: 1.5; color: #4a6280">Sensoren sættes på undersiden af containerlåget og er klar til at måle med det samme.</span></div>
+</li>
+<li style="display: flex; gap: 16px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 99px; background: #e3efff; color: #0b5ed7; font-size: 16px; font-weight: 700">2</span>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 600">Sensoren måler og sender</span><span style="font-size: 16px; line-height: 1.5; color: #4a6280">Den måler løbende fyldningen og sender målingerne trådløst – uden kabler eller gateway på stedet.</span></div>
+</li>
+<li style="display: flex; gap: 16px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 99px; background: #e3efff; color: #0b5ed7; font-size: 16px; font-weight: 700">3</span>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 600">Containeren vises i BinMate</span><span style="font-size: 16px; line-height: 1.5; color: #4a6280">Målingerne samles i platformen, så du kan tømme efter behov.</span></div>
+</li>
+</ol>
+</div>
+<img src="assets/installation.png" alt="Affaldscontainere med BinMate, og BinMate-appen på en telefon, der viser fyldningsgrad og de mest fyldte beholdere" style="display: block; width: 100%; height: auto">
+</div>
+
+<div style="margin-top: 72px">
+<h3 style="margin: 0 0 20px; font-size: 26px; font-weight: 700">Tekniske specifikationer</h3>
+<div style="overflow-x: auto; border-radius: 14px; border: 1px solid #e1e8f0">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; font-size: 17px">
+<tbody>
+<tr><th scope="row" style="border-bottom: 1px solid #e1e8f0; text-align: left; padding: 14px 20px; width: 40%; font-weight: 600">Måletype</th><td style="border-bottom: 1px solid #e1e8f0; padding: 14px 20px; color: #4a6280">Radar</td></tr>
+<tr><th scope="row" style="border-bottom: 1px solid #e1e8f0; text-align: left; padding: 14px 20px; width: 40%; font-weight: 600">Måleområde</th><td style="border-bottom: 1px solid #e1e8f0; padding: 14px 20px; color: #4a6280">Op til 4m</td></tr>
+<tr><th scope="row" style="border-bottom: 1px solid #e1e8f0; text-align: left; padding: 14px 20px; width: 40%; font-weight: 600">Batterilevetid</th><td style="border-bottom: 1px solid #e1e8f0; padding: 14px 20px; color: #4a6280">8+ år - ved 2 målinger om dagen</td></tr>
+<tr><th scope="row" style="border-bottom: 1px solid #e1e8f0; text-align: left; padding: 14px 20px; width: 40%; font-weight: 600">Forbindelse</th><td style="border-bottom: 1px solid #e1e8f0; padding: 14px 20px; color: #4a6280">LTE-M, LoRaWAN</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; width: 40%; font-weight: 600">Dimension</th><td style="padding: 14px 20px; color: #4a6280">100x100x70mm</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<section style="max-width: 1200px; margin: 0 auto; padding: 88px 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; padding: 48px; border-radius: 20px; background: #e7f0fd">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; font-weight: 700; letter-spacing: -0.015em">Kontakt os for at høre mere om mulighederne</h2>
+<p style="margin: 0; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.6; color: #4a6280">Vi tilpasser vores produkt, så det passer til jeres affaldshåndtering.</p>
+</div>
+<a class="nc-btn" href="kontakt.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border-radius: 8px; background: #0b5ed7; color: #ffffff; font-size: 17px; font-weight: 600; text-decoration: none">Kontakt os</a>
+</div>
+</section>
+</main>
+<footer id="kontakt-info" style="background: #ffffff; border-top: 1px solid #e1e8f0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; font-size: 15px; color: #4a6280">
+<span style="font-weight: 700; color: #0b2545">NanoConnect ApS</span>
+<span>Odense C 5000, Seebladsgade 1 · CVR 45494691 · Alle rettigheder forbeholdes</span>
+<span>© 2026 nanoconnect.dk</span>
+</div>
+</footer>
+</div>
+</body>
+</html>

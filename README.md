@@ -3,7 +3,8 @@
 Static site: plain HTML, no build step.
 
 - `index.html`: forside
-- `binmate-platform.html`, `binmate-sensor.html`, `om-os.html`, `nyheder.html`, `kontakt.html`
+- `binmate.html`, `om-os.html`, `kontakt.html`
+- `nyheder.html`: ready for later, not linked in the menu yet
 - `assets/`: images and favicon
 
 ## Deploy on Coolify
@@ -16,4 +17,4 @@ Static site: plain HTML, no build step.
 
 Alternative: choose **Build Pack: Dockerfile**. The included `Dockerfile` serves the files with nginx on port 80.
 
-To update the site: commit new files and redeploy (or turn on automatic deploys on push).
+To update the site: replace the files, commit, and redeploy (or turn on automatic deploys on push).
